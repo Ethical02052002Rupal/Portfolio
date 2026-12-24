@@ -1,0 +1,4 @@
+/* Navy tint over the header and footer photo */
+#header, #footer { background-color: #123047; background-blend-mode: normal, normal, luminosity; }
+.button, input[type="submit"] { background-color: #0b6e8a; }
+.button:hover { background-color: #0e85a6; }
